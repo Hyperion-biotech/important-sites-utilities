@@ -1,3 +1,5 @@
+![Important sites and utilities](assets/banner.webp)
+
 # Important sites / utilities
 
 A curated collection of important websites and utilities for biotechnology
@@ -43,7 +45,7 @@ task; most tools are free to use.
 
 | Site | What it does |
 |---|---|
-| [CARD](https://card.mcmaster.ca/) | Comprehensive Antibiotic Resistance Database |
+| [The Comprehensive Antibiotic Resistance Database](https://card.mcmaster.ca/) | CARD: resistance genes, proteins and phenotypes |
 | [ResFinder](https://cge.food.dtu.dk/services/ResFinder/) | Find acquired resistance genes in bacterial genomes |
 | [NCBI AMRFinderPlus](https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/) | Identify AMR genes and point mutations |
 | [EUCAST](https://www.eucast.org/) | Antimicrobial susceptibility testing breakpoints and methods |
