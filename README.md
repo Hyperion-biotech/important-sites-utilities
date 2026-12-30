@@ -3,7 +3,7 @@
 # Important sites / utilities
 
 A curated collection of important websites and utilities for biotechnology
-and molecular diagnostics, collected by Jimmy Huygen. Links are grouped by
+and molecular diagnostics. Links are grouped by
 task; most tools are free to use.
 
 ## Sequence search and databases
